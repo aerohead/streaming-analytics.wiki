@@ -10,7 +10,6 @@ Welcome to the streaming-analytics wiki!
 
 === Competitive Online Algorithms
 
-[The Design of Competitive Online Algorithms via a Primal–Dual Approach
-By Niv Buchbinder and Joseph (Seffi) Naor](http://www.tau.ac.il/~nivb/download/pd-survey.pdf)
+[The Design of Competitive Online Algorithms via a Primal–Dual Approach](http://www.tau.ac.il/~nivb/download/pd-survey.pdf) - Niv Buchbinder and Joseph (Seffi) Naor
 
 [Near Optimal Online Algorithms and Fast Approximation Algorithms for Resource Allocation Problems](http://research.microsoft.com/en-us/um/people/nikdev/pubs/GWLfull.pdf) - Research paper on competitive online algorithms.
