@@ -2,9 +2,9 @@ Welcome to the streaming-analytics wiki!
 
 === Anomaly Detection
 
-[http://www.cse.psu.edu/%7Ekasivisw/randsketch.pdf](Streaming Anomaly Detection Using Randomized Matrix Sketching) - Hao Huang, Shiva Kasiviswanathan, General Electric Global Research
+[Streaming Anomaly Detection Using Randomized Matrix Sketching](http://www.cse.psu.edu/%7Ekasivisw/randsketch.pdf) - Hao Huang, Shiva Kasiviswanathan, General Electric Global Research
 
-[https://www.bnl.gov/isd/documents/89130.pdf](Unsupervised Feature Selection on Data Streams) - Hao Huang
+[Unsupervised Feature Selection on Data Streams](https://www.bnl.gov/isd/documents/89130.pdf) - Hao Huang
 
 [Real-Time Anomaly Detection with Spark ML and Akka](https://spark-summit.org/eu-2015/events/real-time-anomaly-detection-with-spark-ml-and-akka/) - Spark Summit 2015.
 
