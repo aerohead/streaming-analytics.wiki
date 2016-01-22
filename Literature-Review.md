@@ -1,5 +1,7 @@
 Welcome to the streaming-analytics wiki!
 
+[](https://gist.github.com/debasishg/8172796)[A collection of links for streaming algorithms and data structures]: Good list of resources to look through.
+
 === Anomaly Detection
 
 [Streaming Anomaly Detection Using Randomized Matrix Sketching](http://www.cse.psu.edu/%7Ekasivisw/randsketch.pdf) - Hao Huang, Shiva Kasiviswanathan, General Electric Global Research
