@@ -1,6 +1,8 @@
 Welcome to the streaming-analytics wiki!
 
-[](https://gist.github.com/debasishg/8172796)[A collection of links for streaming algorithms and data structures]: Good list of resources to look through.
+[A collection of links for streaming algorithms and data structures](https://gist.github.com/debasishg/8172796): A Gist of good resources to look through.
+
+[SEEDB: Automatically Generating Query Visualizations](http://db.csail.mit.edu/pubs/p1581-vartak.pdf): Automatically finds interesting relationships in a relational database by comparing histograms of conditional distributions to their unconditional distributions to find large differences. Uses Earth Mover's distance to compute histogram differences.
 
 === Anomaly Detection
 
