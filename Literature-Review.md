@@ -1,3 +1,6 @@
+Streaming Benchmarks
+* [Benchmarking Streaming Computation Engines at Yahoo!](http://yahooeng.tumblr.com/post/135321837876/benchmarking-streaming-computation-engines-at)
+
 Important Resources
 * [A collection of links for streaming algorithms and data structures](https://gist.github.com/debasishg/8172796): A Gist of good resources to look through.
 * [SEEDB: Automatically Generating Query Visualizations](http://db.csail.mit.edu/pubs/p1581-vartak.pdf): Automatically finds interesting relationships in a relational database by comparing histograms of conditional distributions to their unconditional distributions to find large differences. Uses Earth Mover's distance to compute histogram differences.
