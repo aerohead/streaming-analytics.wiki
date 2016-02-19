@@ -10,6 +10,13 @@ Anomaly Detection
 * [Unsupervised Feature Selection on Data Streams](https://www.bnl.gov/isd/documents/89130.pdf) - Hao Huang
 * [Real-Time Anomaly Detection with Spark ML and Akka](https://spark-summit.org/eu-2015/events/real-time-anomaly-detection-with-spark-ml-and-akka/) - Spark Summit 2015.
 
+Data Sketches
+* [Data Sketches: Fast, Approximate Analysis of Big Data](http://yahooeng.tumblr.com/post/135390948446/data-sketches): Yahoo Engineering blog article about data sketches, the problems they solve, and a Java library called [DataSketch](http://datasketches.github.io/docs/KeyFeatures.html).
+* [Sketch Techniques for Approximate Query Processing - Graham Cormode](http://dimacs.rutgers.edu/~graham/pubs/papers/sk.pdf): A good review paper for sketch techniques
+* [Probabilistic Counting Algorithms for Data Base Applications](http://db.cs.berkeley.edu/cs286/papers/flajoletmartin-jcss1985.pdf): Seminal paper on sketching
+* [Sketch Equations](https://github.com/DataSketches/DataSketches.github.io/blob/master/docs/SketchEquations.pdf): Fundamentals of the math behind sketches, including the statistical theory of guaranteed estimation error bounds.
+* [Yahoo overview of sketching](http://datasketches.github.io/docs/TheChallenge.html): Introduces the intuition, math, and solutions to sketch problems.
+
 Competitive Online Algorithms
 * [The Design of Competitive Online Algorithms via a Primal–Dual Approach](http://www.tau.ac.il/~nivb/download/pd-survey.pdf) - Niv Buchbinder and Joseph (Seffi) Naor1. 
 * [Near Optimal Online Algorithms and Fast Approximation Algorithms for Resource Allocation Problems](http://research.microsoft.com/en-us/um/people/nikdev/pubs/GWLfull.pdf) - Research paper on competitive online algorithms.
