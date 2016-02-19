@@ -17,6 +17,10 @@ Data Sketches
 * [Sketch Equations](https://github.com/DataSketches/DataSketches.github.io/blob/master/docs/SketchEquations.pdf): Fundamentals of the math behind sketches, including the statistical theory of guaranteed estimation error bounds.
 * [Yahoo overview of sketching](http://datasketches.github.io/docs/TheChallenge.html): Introduces the intuition, math, and solutions to sketch problems.
 
+Bloom Filters
+
+Minhash/Locality Sensitive Hashing
+
 Competitive Online Algorithms
 * [The Design of Competitive Online Algorithms via a Primal–Dual Approach](http://www.tau.ac.il/~nivb/download/pd-survey.pdf) - Niv Buchbinder and Joseph (Seffi) Naor1. 
 * [Near Optimal Online Algorithms and Fast Approximation Algorithms for Resource Allocation Problems](http://research.microsoft.com/en-us/um/people/nikdev/pubs/GWLfull.pdf) - Research paper on competitive online algorithms.
