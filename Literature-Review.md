@@ -1,5 +1,5 @@
 Streaming Benchmarks
-* [Benchmarking Streaming Computation Engines at Yahoo!](http://yahooeng.tumblr.com/post/135321837876/benchmarking-streaming-computation-engines-at)
+* [Benchmarking Streaming Computation Engines at Yahoo!](http://yahooeng.tumblr.com/post/135321837876/benchmarking-streaming-computation-engines-at): A comparison of Storm, Flink, and Spark on a common sequence of operations.
 
 Important Resources
 * [A collection of links for streaming algorithms and data structures](https://gist.github.com/debasishg/8172796): A Gist of good resources to look through.
